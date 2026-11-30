@@ -1,80 +1,80 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "discovered": [
     {
-      "ticker": "MPARK.IS",
-      "market": "BIST",
-      "composite_score": 0.447
-    },
-    {
-      "ticker": "ABBV",
+      "ticker": "IBM",
       "market": "ABD",
-      "composite_score": 0.436
+      "composite_score": 0.553
     },
     {
-      "ticker": "TSKB.IS",
-      "market": "BIST",
-      "composite_score": 0.42
-    },
-    {
-      "ticker": "WFC",
+      "ticker": "MU",
       "market": "ABD",
-      "composite_score": 0.406
-    },
-    {
-      "ticker": "GE",
-      "market": "ABD",
-      "composite_score": 0.379
-    },
-    {
-      "ticker": "TXN",
-      "market": "ABD",
-      "composite_score": 0.373
-    },
-    {
-      "ticker": "VZ",
-      "market": "ABD",
-      "composite_score": 0.358
+      "composite_score": 0.534
     },
     {
       "ticker": "RYSAS.IS",
       "market": "BIST",
-      "composite_score": 0.358
+      "composite_score": 0.521
     },
     {
-      "ticker": "ISGYO.IS",
+      "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.358
+      "composite_score": 0.49
     },
     {
-      "ticker": "CVX",
-      "market": "ABD",
-      "composite_score": 0.357
+      "ticker": "SELEC.IS",
+      "market": "BIST",
+      "composite_score": 0.456
     },
     {
-      "ticker": "DIS",
+      "ticker": "ABBV",
       "market": "ABD",
-      "composite_score": 0.323
+      "composite_score": 0.448
+    },
+    {
+      "ticker": "TSKB.IS",
+      "market": "BIST",
+      "composite_score": 0.434
     },
     {
       "ticker": "AXP",
       "market": "ABD",
-      "composite_score": 0.281
+      "composite_score": 0.39
     },
     {
-      "ticker": "CSCO",
+      "ticker": "KO",
       "market": "ABD",
-      "composite_score": 0.261
+      "composite_score": 0.339
+    },
+    {
+      "ticker": "TXN",
+      "market": "ABD",
+      "composite_score": 0.336
+    },
+    {
+      "ticker": "DIS",
+      "market": "ABD",
+      "composite_score": 0.329
+    },
+    {
+      "ticker": "WFC",
+      "market": "ABD",
+      "composite_score": 0.316
     },
     {
       "ticker": "HON",
       "market": "ABD",
-      "composite_score": 0.26
+      "composite_score": 0.273
     },
     {
       "ticker": "JNJ",
       "market": "ABD",
-      "composite_score": 0.246
+      "composite_score": 0.264
+    },
+    {
+      "ticker": "CAT",
+      "market": "ABD",
+      "composite_score": 0.255
     }
   ]
 }
