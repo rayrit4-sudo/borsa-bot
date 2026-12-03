@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "discovered": [
-    {
-      "ticker": "SELEC.IS",
-      "market": "BIST",
-      "composite_score": 0.633
-    },
     {
       "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.535
+      "composite_score": 0.534
     },
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.49
+      "composite_score": 0.482
+    },
+    {
+      "ticker": "SELEC.IS",
+      "market": "BIST",
+      "composite_score": 0.48
+    },
+    {
+      "ticker": "LMT",
+      "market": "ABD",
+      "composite_score": 0.474
+    },
+    {
+      "ticker": "MA",
+      "market": "ABD",
+      "composite_score": 0.468
     },
     {
       "ticker": "ABBV",
       "market": "ABD",
-      "composite_score": 0.475
-    },
-    {
-      "ticker": "IBM",
-      "market": "ABD",
-      "composite_score": 0.448
+      "composite_score": 0.468
     },
     {
       "ticker": "TSKB.IS",
       "market": "BIST",
-      "composite_score": 0.448
-    },
-    {
-      "ticker": "LLY",
-      "market": "ABD",
-      "composite_score": 0.404
+      "composite_score": 0.433
     },
     {
       "ticker": "AXP",
       "market": "ABD",
-      "composite_score": 0.395
+      "composite_score": 0.419
     },
     {
-      "ticker": "KO",
+      "ticker": "IBM",
       "market": "ABD",
-      "composite_score": 0.378
+      "composite_score": 0.387
     },
     {
-      "ticker": "RYSAS.IS",
-      "market": "BIST",
-      "composite_score": 0.371
+      "ticker": "HON",
+      "market": "ABD",
+      "composite_score": 0.387
     },
     {
       "ticker": "TXN",
       "market": "ABD",
-      "composite_score": 0.353
+      "composite_score": 0.366
+    },
+    {
+      "ticker": "V",
+      "market": "ABD",
+      "composite_score": 0.347
     },
     {
       "ticker": "WFC",
       "market": "ABD",
-      "composite_score": 0.345
+      "composite_score": 0.344
     },
     {
       "ticker": "DIS",
       "market": "ABD",
-      "composite_score": 0.329
+      "composite_score": 0.332
     },
     {
-      "ticker": "TKFEN.IS",
-      "market": "BIST",
-      "composite_score": 0.313
-    },
-    {
-      "ticker": "MCD",
+      "ticker": "WMT",
       "market": "ABD",
-      "composite_score": 0.274
+      "composite_score": 0.275
     }
   ]
 }
