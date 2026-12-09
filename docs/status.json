@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-09T04:00:27+00:00",
+  "last_updated": "2026-12-09T20:00:37+00:00",
   "market_status": {
     "bist_open": false,
-    "us_open": false
+    "us_open": true
   },
-  "note": "Piyasalar kapalı — fiyatlar güncellenmedi.",
+  "note": null,
   "cash": 57480.29,
   "total_value": 94724.25,
   "initial_cash": 100000.0,

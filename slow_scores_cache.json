@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "tickers": {
     "THYAO.IS": {
       "fundamental_score": -0.052569599509803965,
@@ -8,61 +8,61 @@
       "sector": "Industrials"
     },
     "GARAN.IS": {
-      "fundamental_score": 0.742957564102564,
+      "fundamental_score": 0.7432686217948717,
       "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Financial Services"
     },
     "AKBNK.IS": {
-      "fundamental_score": 0.5148266602564102,
-      "news_score": 1.0,
+      "fundamental_score": 0.5143709038461538,
+      "news_score": 0.0,
       "long_term_score": 1.0,
       "sector": "Financial Services"
     },
     "ASELS.IS": {
-      "fundamental_score": 0.46258361881868126,
+      "fundamental_score": 0.4326873097527472,
       "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Industrials"
     },
     "KCHOL.IS": {
       "fundamental_score": 0.4308439814005602,
-      "news_score": 1.0,
-      "long_term_score": 0.49774803874502105,
+      "news_score": 0.0,
+      "long_term_score": 0.5107864108284901,
       "sector": "Industrials"
     },
     "SISE.IS": {
-      "fundamental_score": 0.2290419475081699,
+      "fundamental_score": 0.2295716141748366,
       "news_score": -0.6666666666666666,
-      "long_term_score": -0.7300906853397684,
+      "long_term_score": -0.7589586017649502,
       "sector": "Industrials"
     },
     "EREGL.IS": {
-      "fundamental_score": 0.4903334660224089,
+      "fundamental_score": 0.4960987517366946,
       "news_score": 1.0,
-      "long_term_score": -0.4853956322123867,
+      "long_term_score": -0.4768331334963545,
       "sector": "Basic Materials"
     },
     "BIMAS.IS": {
-      "fundamental_score": 0.457494307414889,
-      "news_score": 0.3333333333333333,
+      "fundamental_score": 0.4544301157940099,
+      "news_score": -1.0,
       "long_term_score": 1.0,
       "sector": "Consumer Defensive"
     },
     "TUPRS.IS": {
-      "fundamental_score": 0.8679369736263736,
-      "news_score": 0.3333333333333333,
+      "fundamental_score": 0.8662666164835164,
+      "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Energy"
     },
     "SAHOL.IS": {
       "fundamental_score": 0.3504527777777777,
       "news_score": 0.0,
-      "long_term_score": 0.4287268191891862,
+      "long_term_score": 0.42412803369831864,
       "sector": "Financial Services"
     },
     "YKBNK.IS": {
-      "fundamental_score": 0.07272930641025639,
+      "fundamental_score": 0.07174218141025639,
       "news_score": 0.0,
       "long_term_score": 1.0,
       "sector": "Financial Services"
@@ -76,19 +76,19 @@
     "PGSUS.IS": {
       "fundamental_score": -0.13347619033333333,
       "news_score": 1.0,
-      "long_term_score": 0.6307871325682595,
+      "long_term_score": 0.5880670316386354,
       "sector": "Industrials"
     },
     "FROTO.IS": {
-      "fundamental_score": 0.03520627208360264,
+      "fundamental_score": 0.0357965413143719,
       "news_score": 1.0,
-      "long_term_score": -0.25002307104177757,
+      "long_term_score": -0.2697231456985628,
       "sector": "Consumer Cyclical"
     },
     "TCELL.IS": {
-      "fundamental_score": 0.2794442171218487,
+      "fundamental_score": 0.28061036890756297,
       "news_score": 1.0,
-      "long_term_score": 0.05407837456152431,
+      "long_term_score": 0.06536678556561282,
       "sector": "Communication Services"
     },
     "ARCLK.IS": {
@@ -98,15 +98,15 @@
       "sector": "Consumer Cyclical"
     },
     "TOASO.IS": {
-      "fundamental_score": 0.36279282902391724,
+      "fundamental_score": 0.36156605429864247,
       "news_score": 1.0,
-      "long_term_score": -0.12725059544778716,
+      "long_term_score": -0.11127690907562438,
       "sector": "Consumer Cyclical"
     },
     "ULKER.IS": {
       "fundamental_score": 0.0713485258006536,
       "news_score": 1.0,
-      "long_term_score": -0.3356221026855556,
+      "long_term_score": -0.32227344500957633,
       "sector": "Consumer Defensive"
     },
     "PETKM.IS": {
@@ -116,25 +116,25 @@
       "sector": "Basic Materials"
     },
     "HALKB.IS": {
-      "fundamental_score": 0.6735935745726497,
+      "fundamental_score": 0.6743836258547008,
       "news_score": -1.0,
-      "long_term_score": 0.5767149418269717,
+      "long_term_score": 0.5447019964320743,
       "sector": "Financial Services"
     },
     "VAKBN.IS": {
-      "fundamental_score": 0.8766526923076924,
+      "fundamental_score": 0.8771580493589743,
       "news_score": 0.0,
-      "long_term_score": 0.6278685782688556,
+      "long_term_score": 0.6142679299302496,
       "sector": "Financial Services"
     },
     "ENJSA.IS": {
-      "fundamental_score": 0.2567738989576599,
+      "fundamental_score": 0.2599162540400775,
       "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Utilities"
     },
     "MGROS.IS": {
-      "fundamental_score": 0.39921327165266113,
+      "fundamental_score": 0.3976508386169468,
       "news_score": 0.0,
       "long_term_score": 1.0,
       "sector": "Consumer Defensive"
@@ -146,15 +146,15 @@
       "sector": "Consumer Cyclical"
     },
     "TAVHL.IS": {
-      "fundamental_score": 0.45700684016779786,
+      "fundamental_score": 0.4582573858408748,
       "news_score": 1.0,
-      "long_term_score": 0.6856873064216293,
+      "long_term_score": 0.656538230702512,
       "sector": "Industrials"
     },
     "KRDMD.IS": {
       "fundamental_score": 0.452844448611111,
       "news_score": -1.0,
-      "long_term_score": -0.15745434319331753,
+      "long_term_score": -0.17694071152780388,
       "sector": "Basic Materials"
     },
     "BAGFS.IS": {
@@ -164,45 +164,45 @@
       "sector": "Basic Materials"
     },
     "GUBRF.IS": {
-      "fundamental_score": 0.49764696130952385,
+      "fundamental_score": 0.49346908150183155,
       "news_score": 0.0,
-      "long_term_score": -0.3117072118576536,
+      "long_term_score": -0.2712026010303341,
       "sector": "Basic Materials"
     },
     "TTKOM.IS": {
       "fundamental_score": 0.2783324963305322,
       "news_score": 0.0,
-      "long_term_score": 0.004973491154428578,
+      "long_term_score": 0.011180557345216613,
       "sector": "Communication Services"
     },
     "AEFES.IS": {
-      "fundamental_score": 0.13316690481092436,
+      "fundamental_score": 0.13305459677521006,
       "news_score": 0.0,
-      "long_term_score": 0.3966590907726424,
+      "long_term_score": 0.3652069830168736,
       "sector": "Consumer Defensive"
     },
     "DOAS.IS": {
       "fundamental_score": -0.18784215719607844,
-      "news_score": 0.6666666666666666,
-      "long_term_score": -0.022955148308617113,
+      "news_score": 0.2,
+      "long_term_score": -0.07799797775604556,
       "sector": "Consumer Cyclical"
     },
     "CCOLA.IS": {
-      "fundamental_score": 0.22821078690476188,
+      "fundamental_score": 0.2374843061355311,
       "news_score": 0.0,
       "long_term_score": -1.0,
       "sector": "Consumer Defensive"
     },
     "AKSA.IS": {
-      "fundamental_score": 0.21316864310224096,
+      "fundamental_score": 0.21103120216817498,
       "news_score": 1.0,
-      "long_term_score": 0.20442749159891238,
+      "long_term_score": 0.21847501328971108,
       "sector": "Consumer Cyclical"
     },
     "OTKAR.IS": {
       "fundamental_score": -0.7939999999999999,
       "news_score": 0.5,
-      "long_term_score": -0.17570154550394135,
+      "long_term_score": -0.1519738779203904,
       "sector": "Consumer Cyclical"
     },
     "ALARK.IS": {
@@ -211,130 +211,124 @@
       "long_term_score": 1.0,
       "sector": "Industrials"
     },
-    "MPARK.IS": {
-      "fundamental_score": 0.3618469658451841,
-      "news_score": 1.0,
-      "long_term_score": 1.0,
+    "SELEC.IS": {
+      "fundamental_score": 0.30629559294871794,
+      "news_score": 0.0,
+      "long_term_score": 0.7272145945992525,
       "sector": "Healthcare"
     },
-    "TSKB.IS": {
-      "fundamental_score": 0.43668334166666667,
+    "INDES.IS": {
+      "fundamental_score": 0.6116256306330532,
       "news_score": 1.0,
-      "long_term_score": 0.31175687346072234,
-      "sector": "Financial Services"
+      "long_term_score": -0.11914316082746923,
+      "sector": "Technology"
+    },
+    "AGHOL.IS": {
+      "fundamental_score": 0.06453249694397763,
+      "news_score": 1.0,
+      "long_term_score": 0.36826275937507913,
+      "sector": "Industrials"
     },
     "AAPL": {
-      "fundamental_score": 0.122474337710084,
+      "fundamental_score": 0.13006347163865545,
       "news_score": 1.0,
-      "long_term_score": 0.74746183781912,
+      "long_term_score": 0.7403479721302928,
       "sector": "Technology"
     },
     "MSFT": {
-      "fundamental_score": 0.4852214821428572,
-      "news_score": -0.3333333333333333,
-      "long_term_score": 0.31625437402997725,
+      "fundamental_score": 0.49352091964285716,
+      "news_score": 1.0,
+      "long_term_score": 0.276098968760927,
       "sector": "Technology"
     },
     "GOOGL": {
-      "fundamental_score": 0.3645432129120879,
+      "fundamental_score": 0.37179575755494504,
       "news_score": 1.0,
-      "long_term_score": 0.6767839736935861,
+      "long_term_score": 0.6547626012048338,
       "sector": "Communication Services"
     },
     "AMZN": {
-      "fundamental_score": 0.2778212091763628,
+      "fundamental_score": 0.28654517689614306,
       "news_score": 0.3333333333333333,
-      "long_term_score": 0.32028233421757557,
+      "long_term_score": 0.31784721463260146,
       "sector": "Consumer Cyclical"
     },
     "NVDA": {
-      "fundamental_score": 0.6600573571428571,
-      "news_score": -1.0,
+      "fundamental_score": 0.6586164464285714,
+      "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Technology"
     },
     "META": {
-      "fundamental_score": 0.5413640231092437,
+      "fundamental_score": 0.5464763713235294,
       "news_score": 1.0,
-      "long_term_score": 0.7282915148311182,
+      "long_term_score": 0.6976577822657575,
       "sector": "Communication Services"
     },
     "NFLX": {
-      "fundamental_score": 0.45226494485294116,
+      "fundamental_score": 0.4531778823529411,
       "news_score": 1.0,
-      "long_term_score": -0.20636449018432557,
+      "long_term_score": -0.17209228866975956,
       "sector": "Communication Services"
     },
     "TSLA": {
       "fundamental_score": -0.42057142761904764,
-      "news_score": -1.0,
-      "long_term_score": -0.1321670169104262,
+      "news_score": 0.0,
+      "long_term_score": -0.08040750660815599,
       "sector": "Consumer Cyclical"
     },
-    "V": {
-      "fundamental_score": 0.24696788077731097,
-      "news_score": 0.0,
-      "long_term_score": 0.8133765903117745,
-      "sector": "Financial Services"
-    },
     "IBM": {
-      "fundamental_score": 0.06202280462184876,
+      "fundamental_score": 0.07532646533613445,
       "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Technology"
     },
-    "MA": {
-      "fundamental_score": 0.022571250000000025,
-      "news_score": 1.0,
-      "long_term_score": 0.7290059465857592,
-      "sector": "Financial Services"
-    },
-    "HON": {
-      "fundamental_score": 0.25486911871094586,
-      "news_score": 1.0,
-      "long_term_score": 0.1221687200320769,
-      "sector": "Industrials"
-    },
-    "MU": {
-      "fundamental_score": 0.7338202850274725,
+    "PANW": {
+      "fundamental_score": 0.0263095238095238,
       "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Technology"
-    },
-    "GE": {
-      "fundamental_score": 0.05598136214985992,
-      "news_score": 0.0,
-      "long_term_score": 1.0,
-      "sector": "Industrials"
-    },
-    "CAT": {
-      "fundamental_score": 0.1667490357142857,
-      "news_score": 1.0,
-      "long_term_score": 1.0,
-      "sector": "Industrials"
     },
     "LMT": {
-      "fundamental_score": -0.02966330178571432,
-      "news_score": 0.6666666666666666,
-      "long_term_score": 0.7542989715819581,
+      "fundamental_score": -0.029045444642857188,
+      "news_score": 0.5,
+      "long_term_score": 0.7506934284893934,
       "sector": "Industrials"
     },
-    "VZ": {
-      "fundamental_score": 0.12687262746444733,
+    "MA": {
+      "fundamental_score": 0.021865741071428597,
       "news_score": 1.0,
-      "long_term_score": 0.19906795518273945,
+      "long_term_score": 0.723478976783311,
+      "sector": "Financial Services"
+    },
+    "T": {
+      "fundamental_score": 0.052773137999892215,
+      "news_score": 0.5,
+      "long_term_score": 0.4963168052337412,
       "sector": "Communication Services"
     },
-    "TMO": {
-      "fundamental_score": 3.785781620342059e-05,
+    "CAT": {
+      "fundamental_score": 0.16405833035714282,
       "news_score": 1.0,
-      "long_term_score": 0.0026725489267367397,
+      "long_term_score": 1.0,
+      "sector": "Industrials"
+    },
+    "TMO": {
+      "fundamental_score": 0.016175141470049535,
+      "news_score": 1.0,
+      "long_term_score": -0.027160221320712163,
       "sector": "Healthcare"
     },
+    "V": {
+      "fundamental_score": 0.24409069327731095,
+      "news_score": 0.0,
+      "long_term_score": 0.8102341110703708,
+      "sector": "Financial Services"
+    },
     "DIS": {
-      "fundamental_score": 0.4225937145819866,
+      "fundamental_score": 0.4222119748841844,
       "news_score": 1.0,
-      "long_term_score": -0.26928382708947984,
+      "long_term_score": -0.2637583255261706,
       "sector": "Communication Services"
     },
     "ABBV": {
@@ -345,9 +339,15 @@
     },
     "WMT": {
       "fundamental_score": -0.34220518921568627,
-      "news_score": 0.0,
+      "news_score": 1.0,
       "long_term_score": 1.0,
       "sector": "Consumer Defensive"
+    },
+    "JNJ": {
+      "fundamental_score": -0.17837282913165273,
+      "news_score": 1.0,
+      "long_term_score": 0.5902830146448432,
+      "sector": "Healthcare"
     }
   }
 }
