@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-09T20:00:37+00:00",
+  "last_updated": "2026-12-10T08:47:43+00:00",
   "market_status": {
-    "bist_open": false,
-    "us_open": true
+    "bist_open": true,
+    "us_open": false
   },
   "note": null,
-  "cash": 57480.29,
-  "total_value": 94724.25,
+  "cash": 63489.26,
+  "total_value": 94019.97,
   "initial_cash": 100000.0,
-  "return_pct": -5.28,
+  "return_pct": -5.98,
   "peak_equity": 102267.54,
-  "drawdown_pct": -7.38,
-  "consecutive_losses": 1,
+  "drawdown_pct": -8.06,
+  "consecutive_losses": 2,
   "positions": [
     {
       "ticker": "WFC",
@@ -25,25 +25,14 @@
       "entry_native_price": 80.25
     },
     {
-      "ticker": "ENJSA.IS",
-      "sector": "Utilities",
-      "market": "BIST",
-      "currency": "TRY",
-      "qty": 60,
-      "avg_price": 114.1,
-      "current_price": 109.7,
-      "unrealized_pct": -3.86,
-      "entry_native_price": 114.0999984741211
-    },
-    {
       "ticker": "BIMAS.IS",
       "sector": "Consumer Defensive",
       "market": "BIST",
       "currency": "TRY",
       "qty": 35,
       "avg_price": 381.25,
-      "current_price": 374.0,
-      "unrealized_pct": -1.9,
+      "current_price": 370.25,
+      "unrealized_pct": -2.89,
       "entry_native_price": 381.25
     },
     {

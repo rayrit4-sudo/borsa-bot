@@ -1,5 +1,5 @@
 {
-  "cash": 57480.2878752543,
+  "cash": 63489.2610580851,
   "positions": {
     "WFC": {
       "qty": 1,
@@ -13,18 +13,6 @@
       "opened_at": "2026-09-30T13:34:43",
       "last_price": 4073.959696042177
     },
-    "ENJSA.IS": {
-      "qty": 60,
-      "avg_price": 114.0999984741211,
-      "sector": "Utilities",
-      "market": "BIST",
-      "currency": "TRY",
-      "entry_native_price": 114.0999984741211,
-      "peak_price": 121.9000015258789,
-      "cost_basis": 6856.268908309937,
-      "opened_at": "2026-10-13T13:38:27",
-      "last_price": 109.69999694824219
-    },
     "BIMAS.IS": {
       "qty": 35,
       "avg_price": 381.25,
@@ -36,7 +24,7 @@
       "cost_basis": 13363.765625,
       "setup": "BIST-teknik",
       "opened_at": "2026-11-10T14:23:35",
-      "last_price": 374.0
+      "last_price": 370.25
     },
     "ASTOR.IS": {
       "qty": 85,
@@ -52,5 +40,5 @@
     }
   },
   "peak_equity": 102267.54052352905,
-  "consecutive_losses": 1
+  "consecutive_losses": 2
 }

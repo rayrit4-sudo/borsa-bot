@@ -26,3 +26,4 @@ timestamp,action,ticker,qty,price,commission,reason,pnl,cash_after
 2026-11-06T20:15:40,SELL,XOM,1,8342.4194,12.51,"trailing-stop (zirve 9318.07 TL, zirveden -10.5%)",-344.23,84362.3
 2026-11-10T14:23:35,BUY,BIMAS.IS,35,381.25,20.02,AL sinyali (skor 0.64),,70998.54
 2026-11-10T14:23:35,BUY,ASTOR.IS,85,158.8,20.25,AL sinyali (skor 0.47),,57480.29
+2026-12-10T08:47:43,SELL,ENJSA.IS,60,100.3,9.03,stop-loss (-12.1%),-847.3,63489.26
