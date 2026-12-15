@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "discovered": [
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.63
+      "composite_score": 0.628
     },
     {
       "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.529
+      "composite_score": 0.557
     },
     {
-      "ticker": "LMT",
+      "ticker": "ABBV",
       "market": "ABD",
-      "composite_score": 0.482
-    },
-    {
-      "ticker": "SELEC.IS",
-      "market": "BIST",
-      "composite_score": 0.444
-    },
-    {
-      "ticker": "PANW",
-      "market": "ABD",
-      "composite_score": 0.443
-    },
-    {
-      "ticker": "VZ",
-      "market": "ABD",
-      "composite_score": 0.403
-    },
-    {
-      "ticker": "BRK-B",
-      "market": "ABD",
-      "composite_score": 0.358
-    },
-    {
-      "ticker": "DIS",
-      "market": "ABD",
-      "composite_score": 0.328
-    },
-    {
-      "ticker": "INDES.IS",
-      "market": "BIST",
-      "composite_score": 0.323
-    },
-    {
-      "ticker": "WMT",
-      "market": "ABD",
-      "composite_score": 0.31
-    },
-    {
-      "ticker": "JNJ",
-      "market": "ABD",
-      "composite_score": 0.292
-    },
-    {
-      "ticker": "CMCSA",
-      "market": "ABD",
-      "composite_score": 0.279
+      "composite_score": 0.473
     },
     {
       "ticker": "LLY",
       "market": "ABD",
-      "composite_score": 0.274
+      "composite_score": 0.435
     },
     {
-      "ticker": "AGHOL.IS",
+      "ticker": "SELEC.IS",
       "market": "BIST",
-      "composite_score": 0.257
+      "composite_score": 0.416
+    },
+    {
+      "ticker": "DOHOL.IS",
+      "market": "BIST",
+      "composite_score": 0.394
+    },
+    {
+      "ticker": "IBM",
+      "market": "ABD",
+      "composite_score": 0.388
+    },
+    {
+      "ticker": "PANW",
+      "market": "ABD",
+      "composite_score": 0.384
+    },
+    {
+      "ticker": "VZ",
+      "market": "ABD",
+      "composite_score": 0.383
+    },
+    {
+      "ticker": "INDES.IS",
+      "market": "BIST",
+      "composite_score": 0.329
+    },
+    {
+      "ticker": "WMT",
+      "market": "ABD",
+      "composite_score": 0.328
     },
     {
       "ticker": "CAT",
       "market": "ABD",
-      "composite_score": 0.22
+      "composite_score": 0.291
+    },
+    {
+      "ticker": "CMCSA",
+      "market": "ABD",
+      "composite_score": 0.287
+    },
+    {
+      "ticker": "BRK-B",
+      "market": "ABD",
+      "composite_score": 0.276
+    },
+    {
+      "ticker": "AGHOL.IS",
+      "market": "BIST",
+      "composite_score": 0.264
     }
   ]
 }
