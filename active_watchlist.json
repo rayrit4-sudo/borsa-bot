@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "discovered": [
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.628
+      "composite_score": 0.612
     },
     {
       "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.557
+      "composite_score": 0.56
     },
     {
-      "ticker": "ABBV",
+      "ticker": "CAT",
       "market": "ABD",
-      "composite_score": 0.473
+      "composite_score": 0.441
     },
     {
       "ticker": "LLY",
@@ -24,17 +24,7 @@
     {
       "ticker": "SELEC.IS",
       "market": "BIST",
-      "composite_score": 0.416
-    },
-    {
-      "ticker": "DOHOL.IS",
-      "market": "BIST",
-      "composite_score": 0.394
-    },
-    {
-      "ticker": "IBM",
-      "market": "ABD",
-      "composite_score": 0.388
+      "composite_score": 0.432
     },
     {
       "ticker": "PANW",
@@ -42,14 +32,14 @@
       "composite_score": 0.384
     },
     {
-      "ticker": "VZ",
-      "market": "ABD",
-      "composite_score": 0.383
+      "ticker": "TRGYO.IS",
+      "market": "BIST",
+      "composite_score": 0.362
     },
     {
       "ticker": "INDES.IS",
       "market": "BIST",
-      "composite_score": 0.329
+      "composite_score": 0.341
     },
     {
       "ticker": "WMT",
@@ -57,24 +47,34 @@
       "composite_score": 0.328
     },
     {
-      "ticker": "CAT",
+      "ticker": "ABBV",
       "market": "ABD",
-      "composite_score": 0.291
+      "composite_score": 0.323
     },
     {
       "ticker": "CMCSA",
       "market": "ABD",
-      "composite_score": 0.287
+      "composite_score": 0.285
     },
     {
       "ticker": "BRK-B",
       "market": "ABD",
-      "composite_score": 0.276
+      "composite_score": 0.271
     },
     {
-      "ticker": "AGHOL.IS",
-      "market": "BIST",
-      "composite_score": 0.264
+      "ticker": "HON",
+      "market": "ABD",
+      "composite_score": 0.263
+    },
+    {
+      "ticker": "IBM",
+      "market": "ABD",
+      "composite_score": 0.239
+    },
+    {
+      "ticker": "KO",
+      "market": "ABD",
+      "composite_score": 0.21
     }
   ]
 }
