@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "discovered": [
-    {
-      "ticker": "BRSAN.IS",
-      "market": "BIST",
-      "composite_score": 0.627
-    },
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.625
+      "composite_score": 0.652
     },
     {
-      "ticker": "IBM",
-      "market": "ABD",
-      "composite_score": 0.552
+      "ticker": "BRSAN.IS",
+      "market": "BIST",
+      "composite_score": 0.63
     },
     {
       "ticker": "CSCO",
       "market": "ABD",
-      "composite_score": 0.459
+      "composite_score": 0.537
     },
     {
       "ticker": "LKMNH.IS",
       "market": "BIST",
-      "composite_score": 0.435
-    },
-    {
-      "ticker": "CAT",
-      "market": "ABD",
-      "composite_score": 0.417
-    },
-    {
-      "ticker": "WMT",
-      "market": "ABD",
-      "composite_score": 0.364
-    },
-    {
-      "ticker": "LLY",
-      "market": "ABD",
-      "composite_score": 0.364
-    },
-    {
-      "ticker": "PANW",
-      "market": "ABD",
-      "composite_score": 0.356
-    },
-    {
-      "ticker": "INDES.IS",
-      "market": "BIST",
-      "composite_score": 0.356
-    },
-    {
-      "ticker": "ISGYO.IS",
-      "market": "BIST",
-      "composite_score": 0.34
-    },
-    {
-      "ticker": "MA",
-      "market": "ABD",
-      "composite_score": 0.335
-    },
-    {
-      "ticker": "RYSAS.IS",
-      "market": "BIST",
-      "composite_score": 0.332
-    },
-    {
-      "ticker": "ABBV",
-      "market": "ABD",
-      "composite_score": 0.329
+      "composite_score": 0.461
     },
     {
       "ticker": "SELEC.IS",
       "market": "BIST",
-      "composite_score": 0.305
+      "composite_score": 0.459
+    },
+    {
+      "ticker": "LLY",
+      "market": "ABD",
+      "composite_score": 0.37
+    },
+    {
+      "ticker": "INDES.IS",
+      "market": "BIST",
+      "composite_score": 0.367
+    },
+    {
+      "ticker": "ISGYO.IS",
+      "market": "BIST",
+      "composite_score": 0.361
+    },
+    {
+      "ticker": "WMT",
+      "market": "ABD",
+      "composite_score": 0.35
+    },
+    {
+      "ticker": "PANW",
+      "market": "ABD",
+      "composite_score": 0.346
+    },
+    {
+      "ticker": "MA",
+      "market": "ABD",
+      "composite_score": 0.336
+    },
+    {
+      "ticker": "LMT",
+      "market": "ABD",
+      "composite_score": 0.335
+    },
+    {
+      "ticker": "TMO",
+      "market": "ABD",
+      "composite_score": 0.33
+    },
+    {
+      "ticker": "RYSAS.IS",
+      "market": "BIST",
+      "composite_score": 0.33
+    },
+    {
+      "ticker": "ABBV",
+      "market": "ABD",
+      "composite_score": 0.326
     }
   ]
 }
