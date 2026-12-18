@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18T12:01:14+00:00",
+  "last_updated": "2026-12-18T17:38:34+00:00",
   "market_status": {
-    "bist_open": true,
-    "us_open": false
+    "bist_open": false,
+    "us_open": true
   },
   "note": null,
   "cash": 63489.26,
