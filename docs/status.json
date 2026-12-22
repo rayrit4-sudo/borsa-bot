@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-21T22:10:38+00:00",
+  "last_updated": "2026-12-22T13:32:38+00:00",
   "market_status": {
-    "bist_open": false,
+    "bist_open": true,
     "us_open": false
   },
-  "note": "Piyasalar kapalı — fiyatlar güncellenmedi.",
+  "note": null,
   "cash": 63489.26,
-  "total_value": 94956.22,
+  "total_value": 94728.72,
   "initial_cash": 100000.0,
-  "return_pct": -5.04,
+  "return_pct": -5.27,
   "peak_equity": 102267.54,
-  "drawdown_pct": -7.15,
+  "drawdown_pct": -7.37,
   "consecutive_losses": 2,
   "positions": [
     {
@@ -31,8 +31,8 @@
       "currency": "TRY",
       "qty": 35,
       "avg_price": 381.25,
-      "current_price": 397.0,
-      "unrealized_pct": 4.13,
+      "current_price": 390.5,
+      "unrealized_pct": 2.43,
       "entry_native_price": 381.25
     },
     {
