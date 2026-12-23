@@ -1,11 +1,6 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "discovered": [
-    {
-      "ticker": "BRSAN.IS",
-      "market": "BIST",
-      "composite_score": 0.648
-    },
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
@@ -17,9 +12,14 @@
       "composite_score": 0.57
     },
     {
-      "ticker": "CSCO",
+      "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.561
+      "composite_score": 0.533
+    },
+    {
+      "ticker": "BRSAN.IS",
+      "market": "BIST",
+      "composite_score": 0.519
     },
     {
       "ticker": "PANW",
@@ -27,54 +27,54 @@
       "composite_score": 0.477
     },
     {
-      "ticker": "LLY",
+      "ticker": "CSCO",
       "market": "ABD",
-      "composite_score": 0.429
+      "composite_score": 0.409
     },
     {
       "ticker": "SELEC.IS",
       "market": "BIST",
-      "composite_score": 0.418
-    },
-    {
-      "ticker": "T",
-      "market": "ABD",
-      "composite_score": 0.409
-    },
-    {
-      "ticker": "RYSAS.IS",
-      "market": "BIST",
-      "composite_score": 0.409
-    },
-    {
-      "ticker": "LKMNH.IS",
-      "market": "BIST",
       "composite_score": 0.38
+    },
+    {
+      "ticker": "OYAKC.IS",
+      "market": "BIST",
+      "composite_score": 0.376
+    },
+    {
+      "ticker": "LLY",
+      "market": "ABD",
+      "composite_score": 0.366
     },
     {
       "ticker": "IBM",
       "market": "ABD",
-      "composite_score": 0.362
+      "composite_score": 0.361
+    },
+    {
+      "ticker": "LKMNH.IS",
+      "market": "BIST",
+      "composite_score": 0.359
     },
     {
       "ticker": "ISGYO.IS",
       "market": "BIST",
-      "composite_score": 0.322
+      "composite_score": 0.346
+    },
+    {
+      "ticker": "ISMEN.IS",
+      "market": "BIST",
+      "composite_score": 0.338
     },
     {
       "ticker": "TMO",
       "market": "ABD",
-      "composite_score": 0.317
+      "composite_score": 0.318
     },
     {
       "ticker": "INDES.IS",
       "market": "BIST",
-      "composite_score": 0.302
-    },
-    {
-      "ticker": "AGHOL.IS",
-      "market": "BIST",
-      "composite_score": 0.291
+      "composite_score": 0.271
     }
   ]
 }
