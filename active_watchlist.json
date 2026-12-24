@@ -1,25 +1,30 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "discovered": [
+    {
+      "ticker": "BRSAN.IS",
+      "market": "BIST",
+      "composite_score": 0.681
+    },
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.642
+      "composite_score": 0.606
     },
     {
       "ticker": "AVGO",
       "market": "ABD",
-      "composite_score": 0.57
+      "composite_score": 0.583
+    },
+    {
+      "ticker": "BRK-B",
+      "market": "ABD",
+      "composite_score": 0.535
     },
     {
       "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.533
-    },
-    {
-      "ticker": "BRSAN.IS",
-      "market": "BIST",
-      "composite_score": 0.519
+      "composite_score": 0.52
     },
     {
       "ticker": "PANW",
@@ -27,54 +32,49 @@
       "composite_score": 0.477
     },
     {
-      "ticker": "CSCO",
-      "market": "ABD",
-      "composite_score": 0.409
-    },
-    {
-      "ticker": "SELEC.IS",
+      "ticker": "TRGYO.IS",
       "market": "BIST",
-      "composite_score": 0.38
-    },
-    {
-      "ticker": "OYAKC.IS",
-      "market": "BIST",
-      "composite_score": 0.376
+      "composite_score": 0.419
     },
     {
       "ticker": "LLY",
       "market": "ABD",
-      "composite_score": 0.366
+      "composite_score": 0.407
+    },
+    {
+      "ticker": "CSCO",
+      "market": "ABD",
+      "composite_score": 0.403
+    },
+    {
+      "ticker": "T",
+      "market": "ABD",
+      "composite_score": 0.384
+    },
+    {
+      "ticker": "V",
+      "market": "ABD",
+      "composite_score": 0.372
     },
     {
       "ticker": "IBM",
       "market": "ABD",
-      "composite_score": 0.361
+      "composite_score": 0.368
     },
     {
-      "ticker": "LKMNH.IS",
+      "ticker": "TSKB.IS",
       "market": "BIST",
-      "composite_score": 0.359
+      "composite_score": 0.353
     },
     {
-      "ticker": "ISGYO.IS",
-      "market": "BIST",
-      "composite_score": 0.346
-    },
-    {
-      "ticker": "ISMEN.IS",
-      "market": "BIST",
-      "composite_score": 0.338
-    },
-    {
-      "ticker": "TMO",
+      "ticker": "COST",
       "market": "ABD",
-      "composite_score": 0.318
+      "composite_score": 0.343
     },
     {
-      "ticker": "INDES.IS",
-      "market": "BIST",
-      "composite_score": 0.271
+      "ticker": "VZ",
+      "market": "ABD",
+      "composite_score": 0.338
     }
   ]
 }
