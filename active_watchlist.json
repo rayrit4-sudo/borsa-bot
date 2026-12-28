@@ -1,55 +1,50 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "discovered": [
     {
       "ticker": "MPARK.IS",
       "market": "BIST",
-      "composite_score": 0.652
+      "composite_score": 0.616
     },
     {
       "ticker": "AVGO",
       "market": "ABD",
-      "composite_score": 0.586
+      "composite_score": 0.589
     },
     {
       "ticker": "CSCO",
       "market": "ABD",
-      "composite_score": 0.556
+      "composite_score": 0.555
     },
     {
       "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.511
+      "composite_score": 0.515
     },
     {
-      "ticker": "V",
-      "market": "ABD",
-      "composite_score": 0.506
-    },
-    {
-      "ticker": "IBM",
-      "market": "ABD",
-      "composite_score": 0.504
-    },
-    {
-      "ticker": "RYSAS.IS",
+      "ticker": "BRSAN.IS",
       "market": "BIST",
-      "composite_score": 0.475
+      "composite_score": 0.5
     },
     {
       "ticker": "LMT",
       "market": "ABD",
-      "composite_score": 0.457
-    },
-    {
-      "ticker": "MA",
-      "market": "ABD",
-      "composite_score": 0.435
+      "composite_score": 0.45
     },
     {
       "ticker": "HON",
       "market": "ABD",
-      "composite_score": 0.415
+      "composite_score": 0.412
+    },
+    {
+      "ticker": "BRK-B",
+      "market": "ABD",
+      "composite_score": 0.371
+    },
+    {
+      "ticker": "V",
+      "market": "ABD",
+      "composite_score": 0.354
     },
     {
       "ticker": "VZ",
@@ -57,14 +52,19 @@
       "composite_score": 0.34
     },
     {
-      "ticker": "COST",
+      "ticker": "SBUX",
       "market": "ABD",
-      "composite_score": 0.335
+      "composite_score": 0.338
     },
     {
       "ticker": "DIS",
       "market": "ABD",
-      "composite_score": 0.328
+      "composite_score": 0.335
+    },
+    {
+      "ticker": "RYSAS.IS",
+      "market": "BIST",
+      "composite_score": 0.331
     },
     {
       "ticker": "PANW",
@@ -72,9 +72,9 @@
       "composite_score": 0.327
     },
     {
-      "ticker": "T",
-      "market": "ABD",
-      "composite_score": 0.309
+      "ticker": "TSKB.IS",
+      "market": "BIST",
+      "composite_score": 0.325
     }
   ]
 }
