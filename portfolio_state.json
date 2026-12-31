@@ -20,11 +20,11 @@
       "market": "BIST",
       "currency": "TRY",
       "entry_native_price": 381.25,
-      "peak_price": 407.75,
+      "peak_price": 412.75,
       "cost_basis": 13363.765625,
       "setup": "BIST-teknik",
       "opened_at": "2026-11-10T14:23:35",
-      "last_price": 406.5
+      "last_price": 412.75
     },
     "ASTOR.IS": {
       "qty": 85,
