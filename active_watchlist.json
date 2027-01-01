@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "discovered": [
     {
-      "ticker": "MPARK.IS",
-      "market": "BIST",
-      "composite_score": 0.604
+      "ticker": "AVGO",
+      "market": "ABD",
+      "composite_score": 0.622
     },
     {
       "ticker": "CSCO",
       "market": "ABD",
-      "composite_score": 0.562
+      "composite_score": 0.559
     },
     {
       "ticker": "DOHOL.IS",
       "market": "BIST",
-      "composite_score": 0.546
+      "composite_score": 0.547
     },
     {
-      "ticker": "GE",
+      "ticker": "MA",
       "market": "ABD",
-      "composite_score": 0.541
-    },
-    {
-      "ticker": "AVGO",
-      "market": "ABD",
-      "composite_score": 0.455
-    },
-    {
-      "ticker": "AKCNS.IS",
-      "market": "BIST",
-      "composite_score": 0.436
-    },
-    {
-      "ticker": "HON",
-      "market": "ABD",
-      "composite_score": 0.424
-    },
-    {
-      "ticker": "T",
-      "market": "ABD",
-      "composite_score": 0.404
-    },
-    {
-      "ticker": "ISDMR.IS",
-      "market": "BIST",
-      "composite_score": 0.389
-    },
-    {
-      "ticker": "V",
-      "market": "ABD",
-      "composite_score": 0.38
+      "composite_score": 0.494
     },
     {
       "ticker": "PANW",
       "market": "ABD",
-      "composite_score": 0.377
+      "composite_score": 0.477
     },
     {
-      "ticker": "BRK-B",
-      "market": "ABD",
-      "composite_score": 0.367
+      "ticker": "MPARK.IS",
+      "market": "BIST",
+      "composite_score": 0.444
     },
     {
-      "ticker": "LMT",
+      "ticker": "GE",
       "market": "ABD",
-      "composite_score": 0.365
+      "composite_score": 0.428
     },
     {
-      "ticker": "IBM",
+      "ticker": "ISDMR.IS",
+      "market": "BIST",
+      "composite_score": 0.388
+    },
+    {
+      "ticker": "MS",
       "market": "ABD",
-      "composite_score": 0.357
+      "composite_score": 0.373
     },
     {
       "ticker": "SBUX",
       "market": "ABD",
-      "composite_score": 0.344
+      "composite_score": 0.366
+    },
+    {
+      "ticker": "AXP",
+      "market": "ABD",
+      "composite_score": 0.361
+    },
+    {
+      "ticker": "VZ",
+      "market": "ABD",
+      "composite_score": 0.34
+    },
+    {
+      "ticker": "TMO",
+      "market": "ABD",
+      "composite_score": 0.334
+    },
+    {
+      "ticker": "MAVI.IS",
+      "market": "BIST",
+      "composite_score": 0.321
+    },
+    {
+      "ticker": "BRK-B",
+      "market": "ABD",
+      "composite_score": 0.316
     }
   ]
 }
